@@ -3,7 +3,7 @@ import axios from "axios";
 // Create instance
 const api = axios.create({
   // Use .env.local in Vite (VITE_API_URL=http://localhost:5000/api)
-  baseURL: import.meta.env.VITE_API_URL || "http://localhost:5000/api",
+  baseURL: import.meta.env.VITE_BE_URL || "http://localhost:5000/api",
   headers: {
     "Content-Type": "application/json",
   },
